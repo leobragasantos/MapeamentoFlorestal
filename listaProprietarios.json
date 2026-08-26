@@ -1,0 +1,194 @@
+[
+    {
+        "id": 1,
+        "nome": "João Pereira",
+        "contacto": 912912912,
+        "propriedades": [
+            [
+                1,
+                1000,
+                [
+                    39.066673,
+                    -8.756951
+                ],
+                "Mato",
+                "Limpa",
+                "23/03/2026"
+            ],
+            [
+                2,
+                2500,
+                [
+                    39.179478,
+                    -8.471476
+                ],
+                "Pinheiro Bravo",
+                "Não Limpa",
+                "23/03/2026"
+            ]
+        ]
+    },
+    {
+        "id": 2,
+        "nome": "Ana Martins",
+        "contacto": 933333444,
+        "propriedades": [
+            [
+                3,
+                500,
+                [
+                    41.198639,
+                    -7.532056
+                ],
+                "Sobreiro, Carvalho",
+                "Limpa",
+                "24/03/2026"
+            ]
+        ]
+    },
+    {
+        "id": 3,
+        "nome": "Carlos Silva",
+        "contacto": 965874321,
+        "propriedades": [
+            [
+                4,
+                1800,
+                [
+                    40.210123,
+                    -8.429876
+                ],
+                "Eucalipto",
+                "Não Limpa",
+                "24/03/2026"
+            ],
+            [
+                7,
+                3200,
+                [
+                    39.987654,
+                    -7.876543
+                ],
+                "Pinheiro Manso",
+                "Não Limpa",
+                "24/03/2026"
+            ],
+            [
+                8,
+                3200,
+                [
+                    39.987654,
+                    -7.876543
+                ],
+                "Pinheiro Manso",
+                "Limpa",
+                "24/03/2026"
+            ]
+        ]
+    },
+    {
+        "id": 4,
+        "nome": "Mariana Costa",
+        "contacto": 912556778,
+        "propriedades": [
+            [
+                6,
+                950,
+                [
+                    40.640505,
+                    -8.653753
+                ],
+                "Carvalho, Mato",
+                "Não Limpa",
+                "24/03/2026"
+            ],
+            [
+                5,
+                1900,
+                [
+                    40.64,
+                    -8.65111
+                ],
+                "Mato",
+                "Limpa",
+                "18/03/2026"
+            ],
+            [
+                9,
+                1700,
+                [
+                    40.64427,
+                    -8.64554
+                ],
+                "Mato Alto",
+                "Não Limpa",
+                "24/03/2026"
+            ]
+        ]
+    },
+    {
+        "id": 5,
+        "nome": "Ricardo Fernandes",
+        "contacto": 916778899,
+        "propriedades": [
+            [
+                11,
+                2100,
+                [
+                    39.399872,
+                    -8.224454
+                ],
+                "Eucalipto, Mato",
+                "Não Limpa",
+                "24/03/2026"
+            ],
+            [
+                12,
+                1750,
+                [
+                    39.405,
+                    -8.23
+                ],
+                "Pinheiro",
+                "Não Limpa",
+                "24/03/2026"
+            ]
+        ]
+    },
+    {
+        "id": 6,
+        "nome": "Leonardo Braga",
+        "contacto": 962904546,
+        "propriedades": [
+            [
+                13,
+                500,
+                [
+                    36.124578,
+                    -8.326598
+                ],
+                "Palmeira Virgem",
+                "Limpa",
+                "24/03/2026"
+            ]
+        ]
+    },
+    {
+        "id": 7,
+        "nome": "Lygia Sá Werneck",
+        "contacto": 999999999,
+        "propriedades": [
+            [
+                14,
+                2100,
+                [
+                    36.254187,
+                    -8.36985
+                ],
+                "Erva Mate",
+                "Não Limpa",
+                "25/03/2026"
+            ]
+        ]
+    }
+]
